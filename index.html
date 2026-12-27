@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Bilal Siddiqui, creative strategist</title>
+<meta name="claude:search" content="A personal portfolio site that behaves like a Mac desktop. The visitor types a joke password while two painted figures reach for each other, then opens apps in a dock to read about the owner's ad work, process, results and contact details. Playful, bright, painterly intro and a clean light desktop.">
+<meta name="description" content="Creative strategist and performance marketer. I work out why people don’t buy, make the ad that answers it, then check the maths.">
+<meta property="og:title" content="Bilal Siddiqui, creative strategist">
+<meta property="og:description" content="I work out why people don’t buy, make the ad that answers it, then check the maths.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://siddiquibilal406-ctrl.github.io/">
+<meta property="og:image" content="https://siddiquibilal406-ctrl.github.io/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#2d4652">
+<link rel="preload" as="image" href="assets/img/sky.webp">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ 1. The painting and the password ============ -->
+<main class="gate" id="gate" aria-label="Welcome">
+  <img class="sky" src="assets/img/sky.webp" alt="">
+  <div class="figs" id="figs">
+    <div class="fig me"><div class="bob">
+      <img src="assets/img/me.webp" width="1300" height="563" alt="Bilal, painted in a red hoodie and holding a laptop, reaching right"></div></div>
+    <div class="fig you"><div class="bob">
+      <img src="assets/img/you.webp" width="1300" height="559" alt="Painted figure in a blue suit holding a contract, with a sticky note that says you, reaching left">
+      <span class="tag">you</span></div></div>
+    <i class="touch"></i><i class="spark"></i>
+  </div>
+  <form class="lock" id="lock" autocomplete="off">
+    <label for="pass">So close. Type the password.</label>
+    <div class="field">
+      <input id="pass" name="site-greeting" type="text" maxlength="40" autocapitalize="none" autocorrect="off" spellcheck="false" autocomplete="off" aria-describedby="hint" enterkeyhint="go">
+      <button aria-label="Enter"><svg viewBox="0 0 24 24"><path d="M5 12h13M12 6l6 6-6 6"/></svg></button>
+    </div>
+    <p id="hint" aria-live="polite">Hint: hired</p>
+  </form>
+  <button class="skip" id="skip">I’m not ready to commit. Let me in anyway.</button>
+</main>
+
+<!-- ============ 2. The Mac ============ -->
+<div class="mac" id="mac" inert>
+  <header class="bar" id="bar">
+    <nav class="menus" id="menus" aria-label="Menu bar"></nav>
+    <span class="sp"></span>
+    <span class="status" aria-hidden="true">
+      <svg class="batt" viewBox="0 0 28 14"><rect x="1" y="1.5" width="22" height="11" rx="3.4" stroke-width="1.1"/><rect x="3" y="3.5" width="13" height="7" rx="1.6" fill="currentColor" stroke="none"/><path d="M25.4 5.2v3.6" stroke-width="1.8"/></svg>
+      <svg class="wifi" viewBox="0 0 20 15" stroke-width="2.1"><path d="M1.6 5.3a12 12 0 0 1 16.8 0M4.7 8.6a7.6 7.6 0 0 1 10.6 0"/><path d="M10 12.6l.01 0" stroke-width="3.4"/></svg>
+      <svg class="mag" viewBox="0 0 16 16" stroke-width="1.7"><circle cx="6.8" cy="6.8" r="4.8"/><path d="M10.5 10.5 14.4 14.4"/></svg>
+      <svg class="cc" viewBox="0 0 18 16" stroke-width="1.4"><rect x="1" y="1.2" width="16" height="6" rx="3"/><rect x="1" y="8.8" width="16" height="6" rx="3" fill="currentColor"/><circle cx="4.2" cy="4.2" r="1.7" fill="currentColor"/></svg>
+    </span>
+    <time id="clock"></time>
+  </header>
+
+  <section class="desk" aria-label="Desktop">
+    <div class="hero">
+      <button class="voice" id="voice" aria-label="Play Bilal’s message">
+        <canvas id="ring" width="520" height="520" aria-hidden="true"></canvas>
+        <span class="pp"><svg viewBox="0 0 24 24"><path class="play" d="M8.5 5.5v13l10-6.5z"/><path class="pause" d="M8.5 6v12M15.5 6v12"/></svg></span>
+      </button>
+      <h1>I work out why people don’t buy. <br>Then I check the maths.</h1>
+      <p id="sub">I’m Bilal, a creative strategist and performance marketer. Press play and I’ll show you around.</p>
+      <p id="cap" class="cap" aria-live="polite" hidden></p>
+    </div>
+
+    <aside class="todo" aria-label="Short tour">
+      <h2>Got 60 seconds?</h2>
+      <ul>
+        <li><button data-open="about"><i></i>Meet me</button></li>
+        <li><button data-open="work"><i></i>See one ad, and why</button></li>
+        <li><button data-open="show" data-ep="1"><i></i>Guess which ad sold more</button></li>
+        <li><button data-open="ai"><i></i>Ask why not just AI</button></li>
+      </ul>
+    </aside>
+  </section>
+
+  <nav class="dock" id="dock" aria-label="Apps"></nav>
+
+<!-- ============ 3. The windows ============ -->
+<div id="wins">
+
+<section class="win" id="w-about" data-title="About This Bilal" style="--w:780px">
+  <div class="about">
+    <img class="pic" src="assets/img/portrait.webp" width="720" height="960" alt="Bilal in a dark jacket, hands in pockets, smiling">
+    <div>
+      <h2>Bilal Siddiqui</h2>
+      <p class="lead">Half psychology, half maths.</p>
+      <dl>
+        <dt>Job</dt><dd>Creative strategist and performance marketer</dd>
+        <dt>Experience</dt><dd>Four years, across fashion, fragrance, skincare and supplements</dd>
+        <dt>Both sides</dt><dd>I’ve bought the media, and I’ve decided what the ads say</dd>
+        <dt>Studied</dt><dd>Maths and economics</dd>
+        <dt>Markets</dt><dd>US, UK, UAE and more</dd>
+        <dt>Open to</dt><dd>Full-time, part-time or consultancy, remotely</dd>
+      </dl>
+      <p class="acts"><a class="mb" data-wa>WhatsApp me</a><a class="mb" data-mail>Email me</a><a class="mb out" target="_blank" rel="noopener">LinkedIn me</a></p>
+    </div>
+  </div>
+  <h3>What you get</h3>
+  <ul class="gets">
+    <li><b>I find the doubt.</b> Reviews, comments and past ads usually say why people aren’t buying. Most ads never answer it.</li>
+    <li><b>I turn it into an ad.</b> One person, one moment, one belief to move. I write the brief and the script, and I design the statics.</li>
+    <li><b>I read the result.</b> Not only which ad won, but what it taught us about the customer, and what to make next.</li>
+  </ul>
+</section>
+
+<section class="win float dark" id="w-video" data-title="FaceTime" style="--w:900px">
+  <div class="ft" id="ft">
+    <img src="assets/img/call.webp" width="1100" height="750" alt="Bilal, smiling at the camera">
+    <video id="vid" playsinline controls preload="none" hidden></video>
+    <div class="ftx"><b>Bilal Siddiqui</b><span id="fts">wants to FaceTime</span></div>
+    <div class="ftb"><button class="no" id="decline"><i><svg viewBox="0 0 24 24"><path d="M7 7l10 10M17 7 7 17"/></svg></i>Decline</button><button class="yes" id="accept"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i>Accept</button></div>
+    <div class="fte" id="fte" hidden><b>Good call. Your turn.</b><p><a class="mb" data-wa>WhatsApp me</a><a class="mb" data-mail>Email me</a></p><button id="again">Play it again</button></div>
+  </div>
+</section>
+
+<section class="win float dark" id="w-work" data-title="WhatsApp" style="--w:1000px">
+  <div class="wa">
+    <div class="chats">
+      <h2>Chats</h2>
+      <label class="find"><svg viewBox="0 0 16 16"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14 14"/></svg><input id="wfind" type="search" placeholder="Search" aria-label="Search chats"></label>
+      <div class="chips"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="new">Unread</button></div>
+      <div id="chatlist"></div>
+    </div>
+    <div class="thread" id="thread"></div>
+  </div>
+</section>
+
+<section class="win float dark" id="w-ai" data-title="Claude" style="--w:1040px">
+  <div class="cl" id="cl">
+    <div class="cs">
+      <button class="cn" id="fresh"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>New</button>
+      <p>Recents</p>
+      <div id="recents"></div>
+      <div class="me2"><i>Y</i><span>you <em>· Hiring plan</em></span></div>
+    </div>
+    <div class="cm">
+      <div class="talk" id="talk" aria-live="polite"></div>
+      <div class="cw">
+        <h2 id="hello"><span id="cspark"></span>Hello, future teammate</h2>
+        <form class="cb" id="cask"><input id="cq" aria-label="Ask a question" placeholder="Why should I hire you and not AI?" autocomplete="off" maxlength="160"><div><span>Bilal <em>Human</em></span><button aria-label="Send"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></div></form>
+        <div class="sug" id="sug"></div>
+        <small>Scripted answers in a copy of the app. No AI is replying to you here.</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="win float dark" id="w-show" data-title="Netflix" style="--w:1180px">
+  <div class="nf" id="nf"></div>
+</section>
+
+<section class="win float" id="w-process" data-title="Notion" style="--w:1120px">
+  <div class="no2" id="notion">
+    <div class="ns">
+      <div class="nw"><i>B</i>Bilal’s library</div>
+      <label class="find"><svg viewBox="0 0 16 16"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14 14"/></svg><input id="nfind" type="search" placeholder="Search" aria-label="Search the library"></label>
+      <nav id="npages" aria-label="Pages"></nav>
+    </div>
+    <article class="np" id="npage" tabindex="-1"></article>
+  </div>
+</section>
+
+<section class="win" id="w-contact" data-title="Gmail" style="--w:1000px">
+  <div class="gm">
+    <div class="gh"><span class="gl"><span id="glogo"></span>Gmail</span><label class="find"><svg viewBox="0 0 16 16"><circle cx="6.8" cy="6.8" r="4.6"/><path d="M10.4 10.4 14 14"/></svg><input id="gfind" type="search" placeholder="Search mail" aria-label="Search mail"></label><img src="assets/img/face.webp" alt=""></div>
+    <div class="gs"><a class="gc" data-mail href="#"><svg viewBox="0 0 24 24"><path d="M4 20l1-4L16.5 4.5l3 3L8 19z"/></svg>Compose</a>
+      <button aria-pressed="true" data-g="in"><svg viewBox="0 0 24 24"><path d="M4 5h16v14H4zM4 14h4.5a3.5 3.5 0 0 0 7 0H20"/></svg>Inbox</button>
+      <button aria-pressed="false" data-g="star"><svg viewBox="0 0 24 24"><path d="M12 4l2.4 5.2 5.6.6-4.2 3.8 1.2 5.6-5-2.9-5 2.9 1.2-5.6L4 9.8l5.6-.6z"/></svg>Starred</button></div>
+    <div class="gb" id="gb"></div>
+  </div>
+</section>
+
+<section class="win" id="w-cv" data-title="Bilal’s CV.pdf" style="--w:820px">
+  <div class="pv" id="pv"></div>
+</section>
+
+</div>
+</div><!-- /mac -->
+
+<div class="toast" id="toast" role="status" hidden></div>
+<dialog class="zoom" id="zoom"><button aria-label="Close image">Close</button><img alt=""></dialog>
+
+<script src="js/icons.js"></script>
+<script src="js/content.js"></script>
+<script src="js/notion.js"></script>
+<script src="js/show.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

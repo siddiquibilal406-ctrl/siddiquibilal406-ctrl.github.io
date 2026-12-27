@@ -353,3 +353,4 @@ dt{color:var(--soft);text-align:right}
   .pv{padding:0 12px 12px}.pv .acts{margin:0 -12px!important;padding:12px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before{animation-duration:.01ms!important;animation-delay:0s!important;animation-iteration-count:1!important;transition-duration:.01ms!important;transition-delay:0s!important}}
+@media(max-width:385px){.f-bb>button:not(.f-skip){min-width:40px}.f-bb{gap:0}}
